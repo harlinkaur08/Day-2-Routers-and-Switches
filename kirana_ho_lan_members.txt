@@ -1,0 +1,14 @@
+Patel Kirana Mart – Head Office Desk
+Day 2 – Task 1: Local Network Members
+
+Device: Laptop
+IP Address: 192.168.1.5
+Subnet Mask: 255.255.255.0
+Default Gateway: 192.168.1.1
+
+Device: iPhone
+IP Address: 192.168.1.11
+Subnet Mask: 255.255.255.0
+Default Gateway: 192.168.1.1
+
+Result: Both devices are connected to the same local network because they have the same default gateway.

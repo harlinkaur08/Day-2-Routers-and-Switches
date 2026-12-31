@@ -1,0 +1,35 @@
+
+
+PS C:\Windows\system32> arp -a
+
+Interface: 192.168.195.1 --- 0x6
+  Internet Address      Physical Address      Type
+  192.168.195.254       00-50-56-e1-ca-c9     dynamic
+  192.168.195.255       ff-ff-ff-ff-ff-ff     static
+  224.0.0.22            01-00-5e-00-00-16     static
+  224.0.0.251           01-00-5e-00-00-fb     static
+  224.0.0.252           01-00-5e-00-00-fc     static
+  239.255.255.250       01-00-5e-7f-ff-fa     static
+  255.255.255.255       ff-ff-ff-ff-ff-ff     static
+
+Interface: 192.168.175.1 --- 0x8
+  Internet Address      Physical Address      Type
+  192.168.175.254       00-50-56-f2-aa-45     dynamic
+  192.168.175.255       ff-ff-ff-ff-ff-ff     static
+  224.0.0.22            01-00-5e-00-00-16     static
+  224.0.0.251           01-00-5e-00-00-fb     static
+  224.0.0.252           01-00-5e-00-00-fc     static
+  239.255.255.250       01-00-5e-7f-ff-fa     static
+  255.255.255.255       ff-ff-ff-ff-ff-ff     static
+
+Interface: 192.168.1.5 --- 0xd
+  Internet Address      Physical Address      Type
+  192.168.1.1           30-bd-13-c8-2c-d8     dynamic <--
+  192.168.1.255         ff-ff-ff-ff-ff-ff     static
+  224.0.0.22            01-00-5e-00-00-16     static
+  224.0.0.251           01-00-5e-00-00-fb     static
+  224.0.0.252           01-00-5e-00-00-fc     static
+  239.255.102.18        01-00-5e-7f-66-12     static
+  239.255.255.250       01-00-5e-7f-ff-fa     static
+  255.255.255.255       ff-ff-ff-ff-ff-ff     static
+PS C:\Windows\system32>

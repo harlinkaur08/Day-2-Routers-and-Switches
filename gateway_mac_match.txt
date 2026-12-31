@@ -1,0 +1,10 @@
+Patel Kirana Mart – Head Office Desk
+Day 2 – Task 3: Gateway MAC Address Match
+
+Gateway IP Address: 192.168.1.1
+
+MAC Address from PowerShell: 30-bd-13-c8-2c-d8
+
+MAC Address from Router Sticker: 30-bd-13-c8-2c-d8
+
+Result: Both MAC addresses match.
